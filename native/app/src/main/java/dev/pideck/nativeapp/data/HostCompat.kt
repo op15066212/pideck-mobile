@@ -4,7 +4,7 @@ package dev.pideck.nativeapp.data
  * 宿主版本与客户端的适配基线。
  *
  * `/api/state` 的 `version` 是桌面端 0.10.0 才加进来的常量字段（老宿主没有，解析出来是 null）。
- * 本客户端按 **0.13.0** 的接口面对账过一次：
+ * 本客户端按 **0.14.1** 的接口面对账过一次：
  * - 0.10.0 → 0.11.3：路由 / 字段 / 流帧完全一致，唯一新增是 `role:"tool"` 消息可以带 `images`；
  * - 0.11.3 → 0.13.0：新增 `GET /api/agents`、`POST /api/agents/:id/use`、
  *   `GET /api/prompt-templates(/:name)`，`/api/state` 多一个 `sessionAgentBindings`，
@@ -18,7 +18,7 @@ package dev.pideck.nativeapp.data
 object HostCompat {
 
     /** 本客户端按哪个桌面端版本对过接口。涨这个值要真的重新对账，别当装饰。 */
-    const val BASELINE = "0.13.2"
+    const val BASELINE = "0.14.1"
 
     /** 取版本号前三段数字（`0.10.0-beta.1` → `[0, 10, 0]`），认不出来返回 null。 */
     fun parse(version: String?): List<Int>? {

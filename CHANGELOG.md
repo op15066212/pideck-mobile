@@ -1,3 +1,10 @@
+## 0.5.79 — 2026-11-30
+
+适配基线 0.13.2 → 0.14.1
+
+- 对账结果：路由集合 26 条完全相同（无新增/删除）、`/api/state` 的返回对象逐字节相同、`toPublicSession` 相同、`agentMessage` 处理未改、runtime 动作与 SSE 帧集合未变。
+- 0.14.1 新增的 `type` 取值（`assistant`/`part`/`snapshot`/`call`/`result`）都来自 provider 适配层，不经过手机消费的 `/api/sessions/:id/stream`。
+
 ## 0.5.78 — 2026-11-23
 
 思考条目：流式中铺内容，结束后收成头部
